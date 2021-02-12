@@ -1,13 +1,23 @@
 Welcome to the EE461LProject wiki!
+
 Project Description:
+
 Create a PoC for an app for a functioning HaaS system to enable users to achieve the following Stakeholder Needs(SN).
+
 Coding Convention:
+
 Our team will be adhering to the traditional PEP 8 style coding convention that is typical for Python development. In addition, we will be using agile methodologies to track our progress and manage our development flow.
+
 Coding Stack (Tools Planned to Use) :
+
 Back End:
+
 MongoDB - back-end database for management of User ID’s, HW resources
+
 Python - API’s will be used in integrated Python packages
+
 Front End:
+
 Flask - python based micro web framework for web development
 React.js - javascript library to build user interfaces
 Node.js - runtime environment to to launch both front-end and back-end
