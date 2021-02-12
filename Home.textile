@@ -58,6 +58,6 @@ _Backend:_ (Pierce Phillips, Jonas Traweek)
 * Implement data encryption (Jonas)
 
 **Schedule:**
-Weekly Timeline before Phase 2 Deadline 3/22
+"Click here":https://docs.google.com/spreadsheets/d/17P-9s178W3MzW0M2TDxxjjMLE0_X89FlEZ8OcpRVZSw/edit?usp=sharing to view our semester schedule!
 
 		
